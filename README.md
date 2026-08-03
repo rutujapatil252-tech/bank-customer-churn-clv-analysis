@@ -62,21 +62,17 @@ Customer churn is one of the most critical challenges in retail banking. Retaini
 
 The project includes an interactive Power BI report workbook (`powerbi/customer_churn_report.pbix`) and comprehensive visualization outputs:
 
-### 1. Risk Score vs. CLV Quadrant Matrix
-![Risk Score vs CLV Quadrant](screenshots/churn_risk_vs_clv_quadrant.png)
-
-### 2. Geographic Churn Rate Distribution
+### 1. Geographic Churn Rate Distribution
 ![Churn by Geography](screenshots/churn_by_geography.png)
 
-### 3. Machine Learning Feature Importances
+### 2. Machine Learning Feature Importances
 ![Feature Importance](screenshots/feature_importance.png)
 
-### 4. Model Confusion Matrix
+### 3. Model Confusion Matrix
 ![Confusion Matrix](screenshots/confusion_matrix.png)
 
 ### Dashboard Features
 - Interactive slicers (Geography, Gender, Product Count, Activity Status)
-- Churn Risk vs. CLV Quadrant matrix chart for high-ROI targeting
 - Geographic churn concentration maps & bar breakdowns
 - Dynamic DAX measures for churn rates, risk distribution, and customer balances
 - Financial risk impact indicators highlighting retained vs. churned capital
@@ -106,8 +102,7 @@ project2/
 ├── 🖼️ screenshots/                    # High-resolution charts & dashboard figures
 │   ├── churn_by_geography.png         # Geographic churn rate comparison
 │   ├── confusion_matrix.png           # Model confusion matrix plot
-│   ├── feature_importance.png        # Feature importance chart
-│   └── churn_risk_vs_clv_quadrant.png # Risk score vs. CLV matrix visualization
+│   └── feature_importance.png        # Feature importance chart
 │
 ├── 📈 powerbi/                        # Interactive dashboards
 │   └── customer_churn_report.pbix     # Interactive Power BI report workbook
@@ -197,6 +192,24 @@ Customers are categorized into four distinct strategic action quadrants based on
 2. **Low Risk / High Value (Protect & Nurture)**: Standard cross-selling and relationship management.
 3. **High Risk / Low Value (Automated Retention)**: Automated email re-engagement and digital survey workflows.
 4. **Low Risk / Low Value (Maintain Efficiency)**: Low-cost automated touchpoints.
+
+### 🏆 Top 10 High-Priority At-Risk Customers (Report Summary)
+
+The table below highlights the top 10 customers prioritized by **Revenue at Risk** ($\text{RevenueAtRisk} = \text{ChurnProbability} \times \text{CLV}$), requiring immediate high-value retention intervention:
+
+| Rank | Age | Account Balance | Estimated Salary | Churn Probability | Customer Lifetime Value (CLV) | Revenue at Risk |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1** | 38 | $250,898.09 | $81,054.00 | 88.31% | $259,003.49 | **$228,714.70** |
+| **2** | 49 | $195,238.29 | $131,083.56 | 92.82% | $208,346.65 | **$193,386.76** |
+| **3** | 50 | $201,009.64 | $158,032.50 | 83.06% | $216,812.89 | **$180,083.54** |
+| **4** | 48 | $213,146.20 | $75,161.25 | 80.75% | $220,662.33 | **$178,180.87** |
+| **5** | 57 | $238,387.56 | $147,964.99 | 70.37% | $253,184.06 | **$178,167.51** |
+| **6** | 53 | $187,602.18 | $186,392.99 | 85.87% | $206,241.48 | **$177,092.98** |
+| **7** | 41 | $181,461.48 | $187,929.43 | 87.50% | $200,254.42 | **$175,225.06** |
+| **8** | 53 | $169,406.33 | $147,311.47 | 94.47% | $184,137.48 | **$173,948.43** |
+| **9** | 60 | $185,648.56 | $192,156.54 | 84.22% | $204,864.21 | **$172,545.42** |
+| **10** | 41 | $176,845.41 | $166,526.26 | 87.86% | $193,498.04 | **$170,004.70** |
+
 
 ---
 

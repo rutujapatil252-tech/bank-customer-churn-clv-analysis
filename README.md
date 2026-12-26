@@ -62,13 +62,29 @@ Customer churn is one of the most critical challenges in retail banking. Retaini
 
 The project includes an interactive Power BI report workbook (`powerbi/customer_churn_report.pbix`) and comprehensive visualization outputs:
 
-### 1. Geographic Churn Rate Distribution
+### Power BI Dashboard Pages
+
+#### 1. Executive Overview
+![Power BI Overview](screenshots/overview.png)
+
+#### 2. Churn Drivers Analysis
+![Power BI Churn Drivers](screenshots/churn%20drivers.png)
+
+#### 3. Revenue at Risk & CLV Segmentation
+![Power BI Revenue at Risk](screenshots/revenue%20at%20risk.png)
+
+#### 4. Data Quality Insights
+![Power BI Data Quality Insights](screenshots/data%20quality%20insights.png)
+
+### Model & Exploratory Visualizations
+
+#### 1. Geographic Churn Rate Distribution
 ![Churn by Geography](screenshots/churn_by_geography.png)
 
-### 2. Machine Learning Feature Importances
+#### 2. Machine Learning Feature Importances
 ![Feature Importance](screenshots/feature_importance.png)
 
-### 3. Model Confusion Matrix
+#### 3. Model Confusion Matrix
 ![Confusion Matrix](screenshots/confusion_matrix.png)
 
 ### Dashboard Features
@@ -82,7 +98,7 @@ The project includes an interactive Power BI report workbook (`powerbi/customer_
 ## 📁 Repository Structure
 
 ```directory
-project2/
+bank-customer-churn-clv-analysis/
 │
 ├── 📓 notebooks/                      # Jupyter notebooks (Pipeline steps 1-4)
 │   ├── 1_customer_churn_analysis.ipynb # Data ingestion, cleaning, & preprocessing
@@ -100,9 +116,13 @@ project2/
 │   └── feature_importance.csv         # Feature weight breakdown from Random Forest
 │
 ├── 🖼️ screenshots/                    # High-resolution charts & dashboard figures
+│   ├── overview.png                   # Power BI executive overview page
+│   ├── churn drivers.png              # Power BI churn drivers page
+│   ├── revenue at risk.png            # Power BI revenue at risk & CLV page
+│   ├── data quality insights.png      # Power BI data quality insights page
 │   ├── churn_by_geography.png         # Geographic churn rate comparison
 │   ├── confusion_matrix.png           # Model confusion matrix plot
-│   └── feature_importance.png        # Feature importance chart
+│   └── feature_importance.png         # Feature importance chart
 │
 ├── 📈 powerbi/                        # Interactive dashboards
 │   └── customer_churn_report.pbix     # Interactive Power BI report workbook
@@ -112,6 +132,7 @@ project2/
 │
 ├── requirements.txt                   # Python environment requirements
 ├── .gitignore                         # Git exclusion rules
+├── LICENSE                            # MIT License
 └── README.md                          # Project documentation
 ```
 
@@ -164,7 +185,7 @@ Point Earned         ███ 4.1%
 
 ## 🛢️ SQL Analytics Pipeline
 
-The SQL script [`sql/churn_data_queries.sql`](file:///c:/Users/Rutuja/Downloads/bank-customer-churn-clv-analysis/sql/churn_data_queries.sql) handles database schema initialization and automated aggregation:
+The SQL script [`sql/churn_data_queries.sql`](sql/churn_data_queries.sql) handles database schema initialization and automated aggregation:
 
 ```sql
 -- Querying Churn Rate by Geography
